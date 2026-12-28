@@ -1,15 +1,15 @@
 ## Deskwoot
 
-**AI-powered customer support platform for teams that want to move fast.**
+**AI customer support platform for teams that want to move fast.**
 
-Deskwoot brings your entire support operation into one place: a multi-channel inbox for email, live chat, WhatsApp, Telegram, Instagram, Facebook, X, LINE, and SMS. Built-in AI chatbot, AI copilot, help center, automation engine, and integrations with Shopify, Stripe, WooCommerce, and more.
+Deskwoot brings your entire support operation into one place, with one shared inbox for 13 channels: live chat, email, WhatsApp, Telegram, LINE, SMS, X, Microsoft Teams, Discord, Facebook Messenger, Instagram, phone through 3CX, and a REST API for your own channels (Enterprise plan). Built-in AI chatbot, AI copilot, help center, automation engine, and integrations with Shopify, Stripe, WooCommerce, and more.
 
 ### Why teams choose Deskwoot
 
-- **10 channels, one inbox** - Stop switching tabs. Every conversation in one dashboard.
-- **AI included, no add-on fees** - AI copilot and AI chatbot ship with every plan. No per-resolution charges.
-- **Set up in 5 minutes** - No engineering or DevOps required. Sign up, connect your channels, go.
-- **From $9/agent/month** - AI chatbot conversations from $0.01 each. Free plan available.
+- **13 channels, one inbox.** Stop switching tabs. Every conversation in one dashboard.
+- **AI included in every paid plan.** The AI chatbot and the AI copilot come with a number of AI conversations each month. You don't need an API key from an AI provider, and there is no charge per resolution.
+- **No engineering or DevOps required.** Sign up, connect your channels, go.
+- **Free plan available.** Prices at [deskwoot.com/pricing](https://deskwoot.com/pricing).
 
 ### Open source
 
@@ -19,6 +19,6 @@ Deskwoot brings your entire support operation into one place: a multi-channel in
 
 ### Links
 
-- [deskwoot.com](https://deskwoot.com) - Platform
-- [API Docs](https://deskwoot.com/docs/api) - REST API documentation
-- [Sign up free](https://deskwoot.com/signup) - No credit card required
+- [deskwoot.com](https://deskwoot.com): Platform
+- [API Docs](https://deskwoot.com/docs/api): REST API documentation
+- [Sign up free](https://deskwoot.com/signup): No credit card required
